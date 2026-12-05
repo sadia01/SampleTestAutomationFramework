@@ -8,6 +8,10 @@ public class CountAPITest {
 		System.out.println("Count API Test Local Merge Case");
 
 		System.out.println("Count API Test Remote Merge");
+		
+		System.out.println("Count API Test Local to Remote Merge Conflict");
+		
+		
 	}
 
 }
