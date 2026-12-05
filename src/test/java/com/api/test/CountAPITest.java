@@ -7,7 +7,7 @@ public class CountAPITest {
 
 		System.out.println("Count API Test Local");
 
-		System.out.println("Count API Test Merge");
+		System.out.println("Count API Test Remote Merge");
 	}
 
 }
