@@ -4,8 +4,10 @@ public class CountAPITest {
 
 	public static void main(String[] args) {
 		System.out.println("Count API Test");
+
 		System.out.println("Count API Test Local");
 
+		System.out.println("Count API Test Merge");
 	}
 
 }
